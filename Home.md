@@ -2,7 +2,7 @@
 
 **Bem-vindo à página oficial do plugin FiltraSelecionados para QGIS!**
 
-![icon](https://github.com/user-attachments/assets/53f02cb6-5b41-4490-a919-11b1e35d1d30)
+![icon128x128](https://github.com/user-attachments/assets/ccf2ff59-d83c-4504-9bb4-23b4af23e94b)
 
 Este plugin foi desenvolvido para aprimorar a experiência de filtragem de feições em camadas vetoriais no QGIS, oferecendo uma solução inteligente e automatizada para a seleção de campos. O `FiltraSelecionados` analisa a estrutura da camada e escolhe o campo mais adequado para aplicar um filtro baseado nas feições selecionadas, buscando (ou criando em camadas editáveis) àqueles campos da tabela de atributos da camada que possuem valores únicos, mitigando a possibilidade de duplicidade nas feições filtradas.
 
