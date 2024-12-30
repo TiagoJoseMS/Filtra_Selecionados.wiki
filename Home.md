@@ -16,7 +16,7 @@ Este plugin foi desenvolvido para aprimorar a experiência de filtragem de feiç
 *   Tratamento especial para campos de texto, garantindo a correta formatação do filtro.
 *   Interface amigável e integrada ao QGIS.
 
-**Autores:** Tiago José M Silva
+**Autor:** Tiago José M Silva
 
 **Versão:** 1.0
 
