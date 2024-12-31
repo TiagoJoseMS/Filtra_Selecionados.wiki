@@ -1,6 +1,6 @@
 # Filtra Selecionados - Plugin QGIS
 
-**Bem-vindo à página oficial do plugin FiltraSelecionados para QGIS!**
+**Bem-vindo à página oficial do plugin Filtra Selecionados para QGIS!**
 
 ![icon128x128](https://github.com/user-attachments/assets/ccf2ff59-d83c-4504-9bb4-23b4af23e94b)
 
