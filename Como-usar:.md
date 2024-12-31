@@ -14,3 +14,5 @@
 *   O plugin prioriza campos com nomes e tipos de dados específicos para otimizar a filtragem.
 *   Campos de texto são tratados com aspas simples na expressão do filtro para garantir a compatibilidade com a sintaxe SQL do QGIS.
 *   Camadas não editáveis que não possuem campos adequados para filtro não serão filtradas.
+
+https://github.com/user-attachments/assets/6d5e58c0-bf03-430a-b96c-53dd2a9cdc77
