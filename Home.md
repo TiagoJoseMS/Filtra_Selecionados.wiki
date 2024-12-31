@@ -1,4 +1,4 @@
-# FiltraSelecionados - Plugin QGIS
+# Filtra Selecionados - Plugin QGIS
 
 **Bem-vindo à página oficial do plugin FiltraSelecionados para QGIS!**
 
