@@ -16,6 +16,6 @@ Este plugin foi desenvolvido para facilitar a filtragem de feições em camadas 
 
 **Autor:** Tiago José M Silva
 
-**Versão:** 1.0
+**Versão:** 1.2
 
 **QGIS Mínimo:** 3.4
