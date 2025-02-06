@@ -16,4 +16,4 @@
 *   Campos de texto são tratados com aspas simples na expressão do filtro para garantir a compatibilidade com a sintaxe SQL do QGIS.
 *   **Camadas não editáveis que não possuem campos adequados para filtro (valores únicos) não serão filtradas.
 
-https://github.com/user-attachments/assets/6d5e58c0-bf03-430a-b96c-53dd2a9cdc77
+https://github.com/user-attachments/assets/4aa0e184-9de7-481c-a4b7-a541e3bdf822
