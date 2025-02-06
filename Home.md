@@ -9,13 +9,13 @@ Este plugin foi desenvolvido para facilitar a filtragem de feições em camadas 
 **Funcionalidades em Destaque:**
 
 *   Seleção inteligente de campos para filtragem, priorizando campos únicos e com nomes sugestivos de chave primária (`fid`, `id`, `cod`, `co_`, `nome`, `no_`).
-*   Suporte a camadas editáveis e não editáveis (WFS, CSV, etc.).
+*   Suporte a camadas editáveis e não editáveis (GPKG, SHP, SGBD, WFS, CSV, etc).
 *   Criação automática de um campo auxiliar (`id_row_nr`) para filtragem em camadas editáveis que não possuem campos adequados.
 *   Tratamento especial para campos de texto, garantindo a correta formatação do filtro.
 *   Interface amigável e integrada ao QGIS.
 
 **Autor:** Tiago José M Silva
 
-**Versão:** 1.2
+**Versão:** 2.0
 
-**QGIS Mínimo:** 3.4
+**QGIS Mínimo:** 3.x
