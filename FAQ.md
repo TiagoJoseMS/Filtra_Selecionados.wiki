@@ -6,7 +6,7 @@ O plugin `FiltraSelecionados` agora só aplica filtros em camadas não editávei
 
 **2. Minha camada WFS tem campos com valores únicos, o filtro foi feito na camada, mas dá erro na hora de mostrar as feições. Por que?**
 
-Mesmo que uma camada WFS possua campos com valores únicos, o filtro pode falhar se a expressão gerada for muito longa. Isso ocorre porque o protocolo WFS, que é usado para acessar essas camadas, muitas vezes utiliza o método GET para fazer requisições, e as URLs dessas requisições têm um tamanho limitado. Quando você seleciona muitas feições e o plugin `FiltraSelecionados` tenta aplicar um filtro com muitos valores na cláusula IN (por exemplo, campo IN ('valor1', 'valor2', ..., 'valorN')), a URL da requisição pode exceder esse limite, resultando em um erro do tipo "Request-URI Too Large". Para contornar esse problema, tente selecionar menos feições por vez ou salve a camada WFS como um arquivo local (por exemplo, Shapefile ou GeoPackage), que não possui essa limitação.
+Mesmo que uma camada WFS possua campos com valores únicos, após a confirmação do usuário para a execução do filtro, a camada pode não ser carregada e o QGIS apresentar um erro. Isso ocorre porque o protocolo WFS, que é usado para acessar essas camadas, muitas vezes utiliza o método GET para fazer requisições, e as URLs dessas requisições têm um tamanho limitado. Quando você seleciona muitas feições e o plugin `FiltraSelecionados` tenta aplicar um filtro com muitos valores na cláusula IN (por exemplo, campo IN ('valor1', 'valor2', ..., 'valorN')), a URL da requisição pode exceder esse limite, resultando em um erro do tipo "Request-URI Too Large". Para contornar esse problema, tente selecionar menos feições por vez ou salve a camada WFS como um arquivo local (por exemplo, Shapefile ou GeoPackage), que não possui essa limitação.
 
 **3. O que fazer se o filtro não funcionar em uma camada (não editável)?**
 
@@ -18,7 +18,7 @@ Se a camada for editável e nenhum campo adequado para filtro for encontrado, o 
 
 **5. Posso alterar as prioridades de seleção de campos?**
 
-Na versão atual (1.0), as prioridades de seleção de campos são fixas. No entanto, você pode modificar o código-fonte do plugin para personalizar as prioridades de acordo com suas necessidades.
+Na versão atual (2.0), as prioridades de seleção de campos são fixas. No entanto, você pode modificar o código-fonte do plugin para personalizar as prioridades de acordo com suas necessidades.
 
 **6. Onde posso obter suporte ou reportar problemas?**
 
